@@ -21,7 +21,7 @@
 </div>
 
 <div align="center">
-    <a href="https://github.com/KomalS2002/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=KomalS2002&row=1&theme=onedark" alt="KomalS2002" width="90%"></a>
+    <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=komalhere001&row=1&theme=onedark" alt="komalhere001" width="90%"></a>
 </div>
 <div align = "center">
     <img align="center" width="30%" alt="developer" src="https://readme-jokes.vercel.app/api">
@@ -55,10 +55,10 @@
 </div>
 
 <div align = "center">
-        <img  src="https://github-readme-stats.vercel.app/api/top-langs?username=KomalS2002&theme=ocean_dark&show_icons=true&locale=en&layout=compact" alt="KomalS2002" width = "31%">
-        <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KomalS2002&theme=nord_dark" width="60%" border = "2px white 10px">
+        <img  src="https://github-readme-stats.vercel.app/api/top-langs?username=komalhere001&theme=ocean_dark&show_icons=true&locale=en&layout=compact" alt="komalhere001" width = "31%">
+        <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=komalhere001&theme=nord_dark" width="60%" border = "2px white 10px">
 </div>
 <div align="center">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=KomalS2002&theme=nord_dark" alt="KomalS2002" width = "36%">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=KomalS2002&theme=ocean_dark" alt="KomalS2002" width = "53%">
+    <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=komalhere001&theme=nord_dark" alt="komalhere001" width = "36%">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=komalhere001&theme=ocean_dark" alt="komalhere001" width = "53%">
 </div>
